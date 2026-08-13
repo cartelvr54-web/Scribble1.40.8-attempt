@@ -1,0 +1,48 @@
+{
+  "_QPVersion": "0.1.1",
+  "name": "${mod_name}",
+  "id": "${mod_id}",
+  "author": "RedBrumbler",
+  "version": "${version}",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.40.8",
+  "description": "Let the Bob Ross in you take over!",
+  "dependencies": [],
+  "coverImage": "cover.gif",
+  "modFiles": [],
+  "libraryFiles": [],
+  "fileCopies": [
+    {
+      "name": "scribbleassets",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/Scribble/scribbleassets"
+    },
+    {
+      "name": "brush.png",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/Scribble/BrushTextures/brush.png"
+    },
+    {
+      "name": "pogchamp.png",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/Scribble/BrushTextures/pogchamp.png"
+    },
+    {
+      "name": "triangle.png",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/Scribble/BrushTextures/triangle.png"
+    },
+    {
+      "name": "full.png",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/Scribble/BrushTextures/full.png"
+    },
+    {
+      "name": "plant.png",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/Scribble/BrushTextures/plant.png"
+    },
+    {
+      "name": "first.png",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/Scribble/Drawings/first.png"
+    },
+    {
+      "name": "second.png",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/Scribble/Drawings/second.png"
+    }
+  ]
+}
